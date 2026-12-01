@@ -17,7 +17,7 @@ Each release is on the [Brickability releases page](https://github.com/trodick/b
 - **Windows**, named such as "Brickability 5.3.0", with tags such as `v5.3.0`. It runs on Windows 10 and Windows 11, with NVDA, JAWS or Narrator.
 - **Android**, named such as "Brickability for Android 1.0.0", with tags such as `android-v1.0.0`. It runs on Android 10 or later, with TalkBack.
 
-The two do the same things, and read the same: a set converted on the phone gives the same file as one converted on Windows. Where they differ, this guide says so, with headings and labels that name Windows or Android. The Android version also gives guided framing: whenever the camera is in use, the phone tells you how to move it until the picture is right.
+The two do the same things, and read the same: a set converted on the phone gives the same file as one converted on Windows. Where they differ, this guide says so, with headings and labels that name Windows or Android. The Android version also gives guided framing: whenever the camera is in use, the phone tells you how to move it until the picture is right. From Android version 1.1.0, in a dim room the phone also turns on its own light, and the camera focuses on its own.
 
 ## What it does
 
@@ -338,6 +338,8 @@ From a set, choose **Piece scanner**. Put the sheet of paper on the table, lay o
 
 - **Scan piece**: the phone says the piece's color and size, which step uses it and where it goes. If the picture isn't right, it says what to fix, such as "Move the phone to your left", "Lower the phone" or "Hold still", checks again every second, and scans by itself when the picture is right, with two short vibrations.
 - **Previous step**, **Next step** and **Repeat step** move through the steps.
+
+From version 1.1.0, if your phone has a light (most do, beside the camera), you don't need a lamp in a dim room. When the room has been dim for a few seconds, the phone turns on its own light, and it stays on until you leave the camera screen. A hand passing over the camera doesn't turn it on. On Android 15 and later, the light also brightens for each scan, like a camera's flash, then dims again. The camera focuses on its own, and on the middle of the sheet just before each scan. The light also comes on for the box and points scanners, but not when reading the code from a computer screen to move your keys, where it would glare on the screen.
 
 In Keys and settings, under Piece scanner, **Keep giving directions for** sets how long the camera screens keep giving directions (45 seconds by default, up to no time limit). If Android's "Time to take action" (Settings, Accessibility, Timing controls) is longer, the longer one is used. **Vibrate when the picture is right** turns the vibration off.
 
