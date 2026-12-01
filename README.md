@@ -369,7 +369,7 @@ Collectible Minifigures come in sealed boxes, so you can't tell which figure is 
 
 1. Choose **Minifigure scanner**, then **Scan a sealed minifigure**. The camera opens.
 2. Put a sealed box on the table, **bottom side up**. On Windows, put it on the sheet under the webcam and hold it still; on Android, hold the phone flat above it. Brickability says the figure as soon as it reads the code, for example "Inside this box: Vampire Knight. Series 25 (71045)." Each box is said once while it stays in view; take it away and put the next one down. **Read code** (Enter on Windows) reads it again.
-3. If it says it can see the shop barcode but not the square code, keep the bottom of the box flat toward the camera and hold still: when it finds the barcode, it looks closely beside it for the square code. If it says the barcode is small in the picture, bring the box closer. The barcode itself is the same on every box, so it never says which figure is inside. The scanner asks the camera for its sharpest picture, so the square code has as much detail as possible.
+3. Brickability reads only the small square code. It never reads the shop barcode, which is the same on every box and so never says which figure is inside. If nothing is said, keep the bottom of the box flat toward the camera and hold still, and bring the box and the camera a little closer; **Read code** (Enter on Windows) tells you what it sees. It looks at each part of the picture enlarged, so a small code can be read, which takes a second or two. The scanner asks the camera for its sharpest picture, so the square code has as much detail as possible.
 
 LEGO does not publish what the codes mean. Fans work them out for each new series, and the codes differ by factory: boxes sold in the Americas are made in Mexico, and boxes sold in Europe are made in the Czech Republic. Brickability knows the codes for **Series 25** from both factories. For any other code it says the code's digits and, when the code is close to a known one, which series it is probably from. Then:
 
@@ -543,7 +543,7 @@ The Android scanner is tested on the phone with drawn pictures only. These check
 12. A keys file from Save keys file for my phone, imported on the phone.
 13. A real wrong key typed in each box on the phone (and on Windows): saving should name the service that refused it. With your real keys, every key should work.
 14. A sealed Series 25 box from each factory (Mexico for the Americas, the Czech Republic for Europe), bottom up, with the phone flat above it at about a hand's height: the right figure is said, once, until the box is taken away.
-15. A box's bottom with the square code covered, then Read code: it should say it sees the shop barcode but not the square code next to it. The phone held high above the box: it should say to bring the box closer. Then close: it should name the figure.
+15. A box's bottom with the square code covered, then Read code: it should give its directions for finding a code and never read out the shop barcode's digits. The phone held high above the box, then lowered slowly: it should name the figure once the square code is close enough.
 16. A dim room, then Read code: it should say the picture is too dark.
 17. Teach code after opening a box whose code it did not know, then the same code again: it should name the figure.
 18. Import code list with a fan list, then a box from that list.
