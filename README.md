@@ -2,7 +2,7 @@
 
 ![Brickability logo: two yellow building bricks with Braille dots on top, one labeled BRICK and the other ABILITY, with sound waves on each side. Beside them, a minifigure in a red cap and dark glasses holds a white cane, building with a red brick next to a golden retriever puppy, and a red accessibility symbol.](logo.jpg)
 
-Brickability lets a blind builder build a LEGO set on their own. It turns a set's picture booklet into text that a screen reader reads aloud: a web page, or printable text for a printer or a braille embosser. It gets the parts list with colors, sorts the pieces into bags and steps, and uses a camera to name a piece and say where it goes, check a sticker, and name the figure in a sealed minifigure box.
+Brickability lets a blind builder build a LEGO set on their own. It turns a set's picture booklet into text that a screen reader reads aloud: a web page, or printable text for a printer or a braille embosser. It gets the parts list with colors, sorts the pieces into bags and steps, and, on Android, uses the phone's camera to name a piece and say where it goes, check a sticker, and name the figure in a sealed minifigure box.
 
 Besides LEGO, it opens sets from **Brickcraft**, **COBI**, **KRE-O**, **Lumibricks** and **MEGA**, whose bricks fit LEGO's and whose instructions are online. When you don't know who makes a set, your AI service can search the web for it.
 
@@ -17,7 +17,7 @@ Each release is on the [Brickability releases page](https://github.com/trodick/b
 - **Windows**, named such as "Brickability 5.3.0", with tags such as `v5.3.0`. It runs on Windows 10 and Windows 11, with NVDA, JAWS or Narrator.
 - **Android**, named such as "Brickability for Android 1.0.0", with tags such as `android-v1.0.0`. It runs on Android 10 or later, with TalkBack.
 
-The two do the same things, and read the same: a set converted on the phone gives the same file as one converted on Windows. Where they differ, this guide says so, with headings and labels that name Windows or Android. The Android version also gives guided framing: whenever the camera is in use, the phone tells you how to move it until the picture is right. From Android version 1.1.0, in a dim room the phone also turns on its own light, and the camera focuses on its own. From Android version 1.4.0, every scanner guides you, and when the picture is right it says so, vibrates twice and flashes a large yellow In position sign for anyone with some sight; the phone also says when it turns its light on, and Brickability updates itself.
+The two do the same things, and read the same: a set converted on the phone gives the same file as one converted on Windows. Where they differ, this guide says so, with headings and labels that name Windows or Android. The Android version also gives guided framing: whenever the camera is in use, the phone tells you how to move it until the picture is right. From Android version 1.1.0, in a dim room the phone also turns on its own light, and the camera focuses on its own. From Android version 1.4.0, every scanner guides you, and when the picture is right it says so, vibrates twice and flashes a large yellow In position sign for anyone with some sight; the phone also says when it turns its light on, and Brickability updates itself. The scanners are on Android only: Windows version 6.0.0 removed its webcam scanners. From Windows version 7.0.0, Brickability for Windows updates itself too. From Windows version 7.3.0 and Android version 1.6.0, your keys move between the two by themselves (see "Keys moving by themselves").
 
 ## What it does
 
@@ -25,11 +25,11 @@ You type a set name or number. Brickability finds the set, lists its instruction
 
 The file opens with a sorting guide, so you can sort each bag into piles before you build. It suggests bead organizers, then lists each bag's pieces and its steps in order, for example "Step 1, 1 Green Plate Round 8 by 8: Place the large round Green plate 8 by 8 on a hard, flat surface. Then step 2, 2 Red Brick 2 by 2: Put one Red brick 2 by 2 in the back left corner."
 
-The **Piece scanner** uses a camera to tell you a piece's color and size, and says where it goes, for example "Place this red 2 by 2 piece in the back left corner of the plate."
+On Android, the **Piece scanner** uses the phone's camera to tell you a piece's color and size, and says where it goes, for example "Place this red 2 by 2 piece in the back left corner of the plate."
 
-The **Minifigure scanner** reads the code on the bottom of a sealed Collectible Minifigures box and tells you which figure is inside, and checks a figure you have put together for parts on backwards or sideways.
+On Android, the **Minifigure scanner** reads the code on the bottom of a sealed Collectible Minifigures box and tells you which figure is inside, and checks a figure you have put together for parts on backwards or sideways.
 
-The **Insiders points scanner** reads the LEGO Insiders points code in a paper booklet and opens its link, so you can claim the points.
+On Android, the **Insiders points scanner** reads the LEGO Insiders points code in a paper booklet and opens its link, so you can claim the points.
 
 ## What you need
 
@@ -43,8 +43,7 @@ On both:
 ### What you need on Windows
 
 - **Windows 10 or Windows 11**, 64-bit.
-- **A screen reader** such as NVDA (free from [the NV Access website](https://www.nvaccess.org)), JAWS or Narrator. Brickability works without one too: everything is shown on screen, and the scanners speak with the Windows voice.
-- **A webcam** for the Piece scanner and the Minifigure scanner, mounted above a plain sheet of paper and looking straight down. Everything else works without one.
+- **A screen reader** such as NVDA (free from [the NV Access website](https://www.nvaccess.org)), JAWS or Narrator. Brickability works without one too: everything is shown on screen.
 - About **300 MB** of free disk space, plus room for downloaded booklets.
 
 You do not need Python or anything else: the release contains everything.
@@ -68,7 +67,9 @@ You do not need Python or anything else: the release contains everything.
 
 Brickability is now in the Start menu under **Brickability**, with **Brickability guide** (the guide, as a web page that opens in your web browser; press H to move from heading to heading) and an uninstaller beside it. To start it, press the Windows key, type **Brickability**, and press Enter, or use the desktop shortcut.
 
-**Updating:** run the newer Brickability_Setup.exe. It replaces the old version and keeps all your converted pages, settings and keys. If Brickability is open, the installer offers to close it first.
+**Updating:** Brickability updates itself. When it starts, and then every hour while it is open, it looks on GitHub, at [trodick/brickability-releases](https://github.com/trodick/brickability-releases/releases), for a newer version for Windows. When there is one, it asks, for example "Brickability 7.1.0 is ready to install. You have version 7.0.0.", and reads out what is new. Choose **Yes** to download it. Usually only the files that changed are downloaded, a few megabytes, however many versions behind you are; the question says about how large it is. Brickability checks every file is complete and undamaged, puts the new files in place, then closes and opens again by itself within a few seconds, saying "Brickability is updated to version 7.1.0." If only some files could be replaced, none are, and it downloads the full installer instead, which installs the same way. All your converted pages, settings and keys are kept. If Brickability is converting or asking you something, the question waits until it is done. Choose **No** and you are not asked about that version again unless you choose Check for updates. **Check for updates** (Alt+A) in the main window looks at any time, and says so when you already have the newest version. To stop these checks, set **Check for updates automatically** (Alt+U) to No in **Keys and settings**. If Brickability is installed for everyone on the computer, Windows asks for administrator rights to install the update.
+
+You can also update by hand: run the newer Brickability_Setup.exe. It replaces the old version and keeps everything. If Brickability is open, the installer offers to close it first. Versions before 7.0.0 can't update themselves, so install 7.0.0 by hand once.
 
 **Uninstalling:** open Windows **Settings**, then **Apps**, then **Installed apps**, find **Brickability** and choose **Uninstall**. Or use **Uninstall Brickability** in its Start menu folder. Your own files are kept: converted pages and settings in `%LOCALAPPDATA%\Brickability`, the instructions you saved wherever you saved them, and your keys in Credential Manager. To remove those too, see "Where things are stored".
 
@@ -132,6 +133,17 @@ If you use Brickability on Windows, you don't need to type your keys again on th
 
 - **Show settings for my phone** (Alt+S) shows a large QR code. On the phone, open Keys and settings and choose **Scan a code from the Windows app**, then hold the phone up to the computer screen, about an arm's length away. The phone says which way to move, vibrates when it has read the code, and asks whether to save what it found. Anyone who can see the code can read your keys, so close the window when you are done. A new code is made every 3 minutes, and the phone refuses a code more than 6 minutes old, so an old photo of it can't be used later. When the phone and the computer are on the same Wi-Fi, the window on the computer closes on its own once the phone has saved the settings.
 - **Save keys file for my phone** (Alt+F) saves a text file with one key per line (one `service: key` per line, such as `brickset: ...`). Send it to the phone (by email or a cable), import it there with **Import keys from a file**, then delete it: it holds your keys as plain text.
+
+On Android 17 and later, after you save a scanned code, the phone asks to reach devices on your local network (Android's Nearby devices permission). Allow it: without it, the window on the computer can't close by itself, and your keys can't move by themselves. To allow it later, open the phone's Settings, then Apps, Brickability, Permissions, Nearby devices.
+
+### Keys moving by themselves
+
+From Windows version 7.3.0 and Android version 1.6.0, once you have scanned the code from **Show settings for my phone**, the computer and the phone are paired, and you don't need to move keys by hand again. When Brickability for Windows starts, and every minute while it is open, it looks for the phone on the same Wi-Fi. If Brickability is open on the phone, each fills in the keys it has none of from the other, and says which it copied, such as "Copied your Gemini key from your phone." on Windows or "Copied your Brickset and Gemini keys from your Windows computer." on the phone. So opening Brickability on both is enough; the phone may wait up to a minute.
+
+- A key you typed is never replaced: only a missing key is copied.
+- Nothing goes over the internet. What the two send each other is sealed with a secret that only they share, from the code you scanned, so another device on the Wi-Fi can't read it.
+- Nothing is said when no key was missing.
+- To pair again, or with another computer, scan a new code. Each keeps up to 5 pairings.
 
 ## Finding a set
 
@@ -326,25 +338,11 @@ When a step uses a sticker, the text has a line starting with **Sticker**. It gi
 
 ## Piece scanner
 
-The Piece scanner says a piece's color, its size and, when the parts list knows it, its name. It finds the step that uses a piece of that size and color and reads where it goes. Load a set and convert its booklet first, so the scanner knows the steps. Without steps it still tells color and size.
+The Piece scanner, on Android, says a piece's color, its size and, when the parts list knows it, its name. It finds the step that uses a piece of that size and color and reads where it goes. Load a set and convert its booklet first, so the scanner knows the steps. Without steps it still tells color and size.
 
-Directions are given as you sit in front of the sheet: the top of the camera's picture is away from you, the bottom is toward you.
+Directions are given as you sit in front of the sheet: the top of the camera's picture is away from you, the bottom is toward you. Windows had webcam scanners until version 6.0.0; scanning is now on the phone only.
 
-### Piece scanner on Windows: a webcam above the sheet
-
-You need a webcam that can look straight down at a sheet of plain paper, for example on a stand or a stack of books, and steady light. Use white paper for colored and dark pieces. For white or light gray pieces, use a dark sheet and calibrate the background again.
-
-1. Choose **Piece scanner (webcam)**. The camera opens and the scanner reminds you to put a sheet of plain white paper flat under the camera. It looks at the camera's picture and tells you what to fix, in your own directions, until the paper fills the view, then says "The paper is in place." For example: "The paper does not reach the left edge of the camera's view. Slide the paper to your left", "The camera sees past the paper on both sides. Lower the camera closer to the paper", or "The picture is too dark. Turn on a lamp". It checks again about once a second while you adjust, says each new direction, and stops after about 45 seconds if it is still not right.
-2. Once: with the sheet empty, choose **Calibrate background**. Then put one 2 by 4 brick or plate on the sheet and choose **Calibrate size**. Both are remembered. Calibrate again if you move the camera, the sheet or the lamp. Neither is done from a picture that is not right: you hear what to fix instead.
-3. Put one piece on the sheet and press Enter. If the scanner cannot see the piece well enough, it says what to do instead of guessing, and keeps guiding you, like a phone camera's guided frame. When it is right, it says "That is right. Hold still while I scan." and scans on its own. It might say:
-   - "Part of the piece is outside the picture, at the left edge. Slide the piece to your right, toward the middle of the sheet."
-   - "The piece is blurry. Hold the piece and the camera still. If it stays blurry, the camera may be too close to focus: raise it a little, then calibrate size again."
-   - "I cannot find a piece." A white or light gray piece cannot be seen on white paper: use a dark sheet, and calibrate the background again.
-4. **Next step**, **Previous step** and **Repeat step** read the steps. Scanning a piece from a later step moves to that step.
-
-The scanner speaks through your screen reader. If none is running, it uses the Windows voice.
-
-### Piece scanner on Android: the phone above the sheet
+### The phone above the sheet
 
 From a set, choose **Piece scanner**. Put the sheet of paper on the table, lay one piece in the middle, and hold your camera above it, pointing down, so it sees the whole sheet. The first time, choose **Allow camera** if the phone asks. There is no calibration: the phone finds the Letter sheet in each picture and measures against it.
 
@@ -379,32 +377,30 @@ It measures the piece from above, so it knows 2 by 2 from 2 by 4, but not a bric
 
 ### Checking a sticker
 
-1. In the Piece scanner, choose **Next sticker** (Alt+X on Windows) to hear the sticker for the current step described; each press after goes to the next one. Scanning a piece from a step that has a sticker also tells you.
+1. In the Piece scanner, choose **Next sticker** to hear the sticker for the current step described; each press after goes to the next one. Scanning a piece from a step that has a sticker also tells you.
 2. Put the sticker on, then lay the piece under the camera, sticker side up, with the part's front toward you and square to the sheet.
-3. Choose **Check sticker** (Alt+K on Windows). The scanner measures where the sticker is and whether it is straight, and says, for example, "Move the sticker about 2 millimeters to your left" or "Turn it slightly clockwise".
+3. Choose **Check sticker**. The scanner measures where the sticker is and whether it is straight, and says, for example, "Move the sticker about 2 millimeters to your left" or "Turn it slightly clockwise".
 4. To tell whether it is the right sticker and the right way up, the camera picture is sent, beside the booklet page that shows the sticker, to the AI service chosen in Keys and settings. It answers, for example, "Turn the sticker 180 degrees". Each check is one request to that service. Without a key, the scanner still checks position and straightness.
 
 ## Minifigure scanner
 
-Choose **Minifigure scanner** (Alt+F on Windows), any time; it needs no set loaded. It asks "What do you want to scan?" with a choice for each:
+On Android, choose **Minifigure scanner**, any time; it needs no set loaded. It asks "What do you want to scan?" with a choice for each:
 
-- **Scan a sealed minifigure** (Alt+S on Windows): say which figure is inside a sealed box, from the code on its bottom.
-- **Scan an assembled minifigure** (Alt+A on Windows): check a figure you have put together for parts on backwards or sideways.
-
-On Windows, Cancel or Escape goes back.
+- **Scan a sealed minifigure**: say which figure is inside a sealed box, from the code on its bottom.
+- **Scan an assembled minifigure**: check a figure you have put together for parts on backwards or sideways.
 
 ### Scanning a sealed minifigure
 
 Collectible Minifigures come in sealed boxes, so you can't tell which figure is inside. Since Series 25 (2024), most boxes have a small square code on the bottom, right next to the shop barcode (UPC), that says which figure it is. The **Minifigure box scanner** reads that code with the camera. Reading codes never uses your AI service.
 
 1. Choose **Minifigure scanner**, then **Scan a sealed minifigure**. The camera opens.
-2. Put a sealed box on the table, **bottom side up**. On Windows, put it on the sheet under the webcam and hold it still; on Android, hold your camera above it, pointing down. Brickability says the figure as soon as it reads the code, for example "Inside this box: Vampire Knight. Series 25 (71045)." From version 1.4.0, Android says "Scanned." first, vibrates and flashes the In position sign, for every code it reads. Each box is said once while it stays in view; take it away and put the next one down. **Read code** (Enter on Windows) reads it again.
-3. Brickability reads only the small square code. It never reads the shop barcode, which is the same on every box and so never says which figure is inside. Until it reads the code, it tells you how to move. On Windows you move the box under the webcam, for example "Part of the box is past the left edge of the picture. Move the box to your right, a little at a time." On Android you move the phone above the box, for example "Move the camera toward you, so the box is in the middle of the picture.", "Move the camera closer to the box.", "Move the camera further away from the box." or "Lower your camera on the left side." When the box is in the middle but no code shows, it says to turn the box so its bottom faces the camera. Left and right are as you face the box, and "away from you" is toward the far edge of the picture. The phone finds the box best on a plain light surface, such as a sheet of white paper; on a dark or busy table it says only whether the light is right and which side of your camera to lower. Each direction is said once the box or the phone has stopped moving, and again every few seconds while it still applies; "I cannot see a box" is said only once, so it stays quiet between boxes. **Read code** (Enter on Windows) says it at once. It looks at each part of the picture enlarged, so a small code can be read, which takes a second or two. The scanner asks the camera for its sharpest picture, so the square code has as much detail as possible.
+2. Put a sealed box on the table, **bottom side up**. Hold your camera above it, pointing down. Brickability says the figure as soon as it reads the code, for example "Inside this box: Vampire Knight. Series 25 (71045)." From version 1.4.0, Android says "Scanned." first, vibrates and flashes the In position sign, for every code it reads. Each box is said once while it stays in view; take it away and put the next one down. **Read code** reads it again.
+3. Brickability reads only the small square code. It never reads the shop barcode, which is the same on every box and so never says which figure is inside. Until it reads the code, it tells you how to move the phone above the box, for example "Move the camera toward you, so the box is in the middle of the picture.", "Move the camera closer to the box.", "Move the camera further away from the box." or "Lower your camera on the left side." When the box is in the middle but no code shows, it says to turn the box so its bottom faces the camera. Left and right are as you face the box, and "away from you" is toward the far edge of the picture. The phone finds the box best on a plain light surface, such as a sheet of white paper; on a dark or busy table it says only whether the light is right and which side of your camera to lower. Each direction is said once the box or the phone has stopped moving, and again every few seconds while it still applies; "I cannot see a box" is said only once, so it stays quiet between boxes. **Read code** says it at once. It looks at each part of the picture enlarged, so a small code can be read, which takes a second or two. The scanner asks the camera for its sharpest picture, so the square code has as much detail as possible.
 
 LEGO does not publish what the codes mean. Fans work them out for each new series, and the codes differ by factory: boxes sold in the Americas are made in Mexico, and boxes sold in Europe are made in the Czech Republic. Brickability knows the codes for **Series 25 to 29** (71045, 71046, 71048, 71051 and 71052), the **Shrek series** (71053), the **Dungeons & Dragons series** (71047), **F1 Race Cars** (71049), **Spider-Man: Across the Spider-Verse** (71050) and **Mighty Machines Series 1** (42233), from both factories, for boxes sold in North America and in the UK and Europe. They come from fan code lists and from [L-Scan](https://github.com/le0pard/lego-scanner), a free minifigure scanner by Oleksii Vasyliev (MIT License); where they overlap, they agree. LEGO can change the codes for a new batch of boxes. For any other code it says the code's digits and, when the code is close to a known one, which series it is probably from. Then:
 
-- **Teach code** (Alt+T on Windows): after you open the box, choose the series and the figure that was inside, or type them. Brickability remembers that code, and other boxes with the same code, from the same factory, hold the same figure.
-- **Import code list** (Alt+I on Windows): add a list of codes from a text or CSV file, such as one a friend or a fan site made for a new series. Each line needs a 7-digit code and the figure's name, such as `6471965, Film Noir Detective`. A line such as `Series 27 (71048)` names the series for the lines after it.
+- **Teach code**: after you open the box, choose the series and the figure that was inside, or type them. Brickability remembers that code, and other boxes with the same code, from the same factory, hold the same figure.
+- **Import code list**: add a list of codes from a text or CSV file, such as one a friend or a fan site made for a new series. Each line needs a 7-digit code and the figure's name, such as `6471965, Film Noir Detective`. A line such as `Series 27 (71048)` names the series for the lines after it.
 
 Some early boxes have a smaller code that does not say which figure is inside; Brickability tells you when it reads one of those. Older series in plastic bags (Series 1 to 24) are not supported.
 
@@ -412,8 +408,8 @@ Some early boxes have a smaller code that does not say which figure is inside; B
 
 It is easy to put a head, hairpiece or legs on backwards by feel. Choose **Minifigure scanner**, then **Scan an assembled minifigure**. The **Assembled minifigure check** opens with the camera on, and tells you which parts are on backwards or sideways, and how to fix each one, the way the sticker check does for stickers:
 
-1. Lay the finished figure **on its back** in the middle of the sheet, front up toward the camera, with its **head away from you**. On Android, hold your camera above it, pointing down.
-2. Choose **Check assembled figure** (Alt+B or Enter on Windows) and hold still. On Android, it first guides you until the picture is right, then says "That is right." and checks. After a few seconds you hear, for example, "2 parts need fixing: the head and the hair. The face is on the back of the head. Turn the head 180 degrees. The ponytail is at the side. Turn the hair a quarter turn so the fringe is above the face." or "The figure looks right."
+1. Lay the finished figure **on its back** in the middle of the sheet, front up toward the camera, with its **head away from you**. Hold your camera above it, pointing down.
+2. Choose **Check assembled figure** and hold still. It first guides you until the picture is right, then says "That is right." and checks. After a few seconds you hear, for example, "2 parts need fixing: the head and the hair. The face is on the back of the head. Turn the head 180 degrees. The ponytail is at the side. Turn the hair a quarter turn so the fringe is above the face." or "The figure looks right."
 3. Fix what it says, then check again.
 
 It also says the expression of the face that shows, such as "The face showing: Scared, with wide eyes and an open mouth." Many heads have a second face printed on the back. When the check can see one, or knows the figure has one, it says that one too, such as "The other side of the head: A calm smile. To show that face instead, turn the head 180 degrees; the hair or hat stays as it is." A second face is never called wrong: you choose which face to show.
@@ -422,7 +418,7 @@ If you scanned the sealed box first, the check is told which figure it is, which
 
 ## Insiders points scanner
 
-Some sets have a square code in the paper building booklet that is worth LEGO Insiders points. Choose **Insiders points scanner** (Alt+O on Windows) from the first screen or main window; it is separate from the minifigure scanner and needs no set loaded. Hold the booklet page with the code under the webcam, or hold your camera above it, pointing down. On Android, from version 1.4.0, it tells you how to move the camera until it reads the code, such as "Bring the camera closer to the page" or "Lower your camera on the left side", then vibrates and flashes the In position sign. Brickability reads the code on its own and says where its link goes, once while the page stays in view. When it is a LEGO link, choose **Open link** (Alt+L on Windows) to open it in your web browser, sign in to your LEGO account there if you are not already, and claim the points on LEGO's own page. Brickability never asks for your LEGO password and does not sign in for you: LEGO has no way for other programs to add points. A link to any other website is opened only after you say yes. If a code holds no link, Brickability reads out what it says. **Read code** (Alt+R on Windows) reads once more on demand.
+Some sets have a square code in the paper building booklet that is worth LEGO Insiders points. On Android, choose **Insiders points scanner** from the first screen; it is separate from the minifigure scanner and needs no set loaded. Hold your camera above the booklet page with the code, pointing down. From version 1.4.0, it tells you how to move the camera until it reads the code, such as "Bring the camera closer to the page" or "Lower your camera on the left side", then vibrates and flashes the In position sign. Brickability reads the code on its own and says where its link goes, once while the page stays in view. When it is a LEGO link, choose **Open link** to open it in your web browser, sign in to your LEGO account there if you are not already, and claim the points on LEGO's own page. Brickability never asks for your LEGO password and does not sign in for you: LEGO has no way for other programs to add points. A link to any other website is opened only after you say yes. If a code holds no link, Brickability reads out what it says. **Read code** reads once more on demand.
 
 ## Costs
 
@@ -448,25 +444,13 @@ Each control has a shortcut letter: press Alt with the letter.
 | Status | Alt+U |
 | Save file | Alt+V |
 | Another set in a new window | Alt+W, or Ctrl+N |
-| Piece scanner | Alt+A |
-| Minifigure scanner | Alt+F |
-| Insiders points scanner | Alt+O |
 | Light kit | Alt+L |
 | Set description and box art | Alt+B |
+| Check for updates | Alt+A |
 | Keys and settings | Alt+K |
 | Exit | Alt+X |
 
-In the Piece scanner: Scan piece Alt+S (or Enter), Repeat step Alt+R, Previous step Alt+P, Next step Alt+N, Check sticker Alt+K, Next sticker Alt+X, Calibrate background Alt+B, Calibrate size Alt+Z, Camera number Alt+M, Open camera Alt+O, Scanner result Alt+T, Close Escape.
-
-In Keys and settings: Show settings for my phone Alt+S, Save keys file for my phone Alt+F (both shown once a key is saved), Log detail Alt+D.
-
-Choosing a minifigure scan: Scan a sealed minifigure Alt+S (or Enter), Scan an assembled minifigure Alt+A, Cancel Escape.
-
-In the Minifigure box scanner: Read code Alt+R (or Enter), Teach code Alt+T, Import code list Alt+I, Camera number Alt+M, Open camera Alt+O, Result Alt+U, Close Escape.
-
-In the Insiders points scanner: Open link Alt+L (or Enter), Read code Alt+R, Camera number Alt+M, Open camera Alt+O, Result Alt+U, Close Escape.
-
-In the Assembled minifigure check: Check assembled figure Alt+B (or Enter), Camera number Alt+M, Open camera Alt+O, Result Alt+U, Close Escape.
+In Keys and settings: Show settings for my phone Alt+S, Save keys file for my phone Alt+F (both shown once a key is saved), Log detail Alt+D, Check for updates automatically Alt+U.
 
 ### TalkBack on Android
 
@@ -487,7 +471,7 @@ Brickability keeps its own files in `%LOCALAPPDATA%\Brickability` (AppData, Loca
 
 | What | Where |
 |---|---|
-| API keys | **Windows Credential Manager**, one entry for each key, named for example `Brickability/ollama_key`. Only your Windows account can read them. To see or remove them, open Control Panel, then Credential Manager, then Windows Credentials. |
+| API keys | **Windows Credential Manager**, one entry for each key, named for example `Brickability/ollama_key`, and `Brickability/phone_pairs` for the phones that keys move to by themselves. Only your Windows account can read them. To see or remove them, open Control Panel, then Credential Manager, then Windows Credentials. |
 | Other settings: converter and model names | `%LOCALAPPDATA%\Brickability\settings.json`. This file never holds keys. |
 | Saved text, parts list and steps | Wherever you choose in the Save As dialog (shown the first time you convert a booklet, and each time you choose Save). Nothing is saved if you choose Cancel. The suggested names say what a file holds: `<set name> main build.html`, such as `Orange Cat main build.html`. For a set with several booklets, one file for each: `<set name> main build booklet <N>.html`, or, if you chose all booklets in one file, `<set name> main build all booklets.html`. For a Creator 3 in 1 set, one file for each model: `<set name> main build.html` for model 1 and `<set name> alternate model <N>, <model name>.html` for the others. For an alternate build: `<name> alternate build of <set name>.html`. Files saved by earlier versions keep their old names and stay in `Documents\Brickability`, such as `11511-1_details.txt` |
 | The file chosen in Save As for each set's text | `%LOCALAPPDATA%\Brickability\saved_files.json` |
@@ -498,8 +482,8 @@ Brickability keeps its own files in `%LOCALAPPDATA%\Brickability` (AppData, Loca
 | Log, for tracing slow or stuck work | `%LOCALAPPDATA%\Brickability\logs\brickability.log` |
 | Set and box art descriptions | `%LOCALAPPDATA%\Brickability\descriptions\` |
 | Light kits: your answer for each set, the kit's PDF, and its converted pages | `%LOCALAPPDATA%\Brickability\lightkits\` |
-| Piece scanner: empty-sheet picture | `%LOCALAPPDATA%\Brickability\scanner_background.png`; camera number and size calibration are in `settings.json` |
-| Minifigure box codes you taught or imported | `%LOCALAPPDATA%\Brickability\minifig_codes.json` |
+| An update's installer, deleted the next time Brickability starts | `%LOCALAPPDATA%\Brickability\updates\` |
+| The update installer's own log | `%LOCALAPPDATA%\Brickability\logs\update-install.log` |
 
 To open the folder, press Windows key and R, type `%LOCALAPPDATA%\Brickability`, and press Enter.
 
@@ -509,13 +493,13 @@ To remove Brickability completely, uninstall it (see "Installing"), delete the `
 
 ### Where things are stored on Android
 
-Your files go to the folder you chose when Save asked, one folder per build, named by what each holds. Nothing goes to a shared folder on your behalf. Keys are kept encrypted on the phone and never written to a file. Downloaded booklets, converted pages, descriptions, settings and your place in the instructions are kept inside the app, so uninstalling Brickability removes them; the files you saved to your own folder stay.
+Your files go to the folder you chose when Save asked, one folder per build, named by what each holds. Nothing goes to a shared folder on your behalf. Keys, and the pairings with your computers, are kept encrypted on the phone and never written to a file. Downloaded booklets, converted pages, descriptions, settings and your place in the instructions are kept inside the app, so uninstalling Brickability removes them; the files you saved to your own folder stay.
 
 ## Settings, checks and the log
 
 **Log detail** in **Keys and settings** (Alt+D there on Windows) sets how much Brickability's log writes, for tracing slow or stuck work: **Problems only** (errors, and slow or stuck work), **Normal** (also how long each page, request and download took; the default), or **Detailed** (every step, for tracing a problem). A change takes effect as soon as you save. The log records how long each page, each request to the AI service, each download and each task took, every retry and why, and the token counts the service reports. It never holds your API keys or the text of the pages. Send the log when you report a problem.
 
-**On Windows**, the log is `%LOCALAPPDATA%\Brickability\logs\brickability.log`. When a page or download takes longer than 90 seconds, or the window stops answering for 15 seconds, the log shows exactly where Brickability is waiting. To check every part of Brickability, run the self-test: press Windows key and R, type the line below, and press Enter. It checks the window library, the PDF reader, screen reader speech, key storage, web access, the webcam and the box code reader, and that every installed file matches `manifest.json`, then writes a report to `%LOCALAPPDATA%\Brickability\self-test.txt`. Each line starts with OK or FAIL.
+**On Windows**, the log is `%LOCALAPPDATA%\Brickability\logs\brickability.log`. When a page or download takes longer than 90 seconds, or the window stops answering for 15 seconds, the log shows exactly where Brickability is waiting. To check every part of Brickability, run the self-test: press Windows key and R, type the line below, and press Enter. It checks the window library, the PDF reader, screen reader speech, key storage, web access, the picture tools and the phone QR code, and that every installed file matches `manifest.json`, then writes a report to `%LOCALAPPDATA%\Brickability\self-test.txt`. Each line starts with OK or FAIL.
 
 ```text
 "%LOCALAPPDATA%\Programs\Brickability\Brickability.exe" --self-test
@@ -546,8 +530,6 @@ If you installed Brickability for every user of the computer, it is in `C:\Progr
 **"Brickability is running. Close it" or the installer cannot replace the program.** Close Brickability (Alt+X), then try again.
 
 **Nothing is spoken.** Brickability speaks through the screen reader that is running. Start NVDA, JAWS or Narrator first. The Status box (Alt+U) always shows the latest message.
-
-**The webcam is not found.** In the scanner window, change **Camera number** (Alt+M) to 1 or 2 and choose **Open camera** (Alt+O). Close other programs that use the camera, such as Teams or Zoom. In Windows Settings, under Privacy and security, then Camera, allow desktop apps to use the camera.
 
 ### If something goes wrong on Android
 
