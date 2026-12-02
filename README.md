@@ -53,6 +53,7 @@ You do not need Python or anything else: the release contains everything.
 
 - **An Android phone with Android 10 or later**, with TalkBack, or without: the phone then says the camera's results in its own voice.
 - **For the camera: a sheet of Letter paper**, white on a dark table, or dark paper on a light table for white and light gray pieces. The camera on the back of the phone is used; you hold your camera above the sheet, pointing down.
+- **For voice commands (optional): the phone's microphone and speech recognition.** Most phones have both; if not, installing the Google app adds speech recognition.
 - The app is made for phones' ARM processors, as almost every Android phone has; a rare phone or Chromebook with an Intel processor can't install it.
 
 ## Installing
@@ -84,12 +85,12 @@ The `.sha256` file beside each APK holds its checksum: a code anyone can use to 
 
 ### Updates on Android
 
-From version 1.4.0, when Brickability opens it looks on this releases page for a newer Android version. If there is one, a dialog says which version it is, what is new in it, and about how large it is, with two buttons:
+From version 1.4.0, when Brickability opens it looks on this releases page for a newer Android version; from version 1.5.0 it also looks every hour while it is on screen. If there is one, a dialog says which version it is, what is new in it, and about how large it is, with two buttons:
 
 - **Update now** downloads the new version and checks that it arrived whole, against the release's checksum. Android then asks you to confirm the install, and Brickability is replaced. Your keys, settings and converted pages are kept. The first time, Android may ask you to allow Brickability to install apps: turn on "Allow from this source", then go back.
-- **Later** keeps the version you have. Brickability does not ask about that version again when it opens.
+- **Later** keeps the version you have. Brickability does not ask about that version again by itself.
 
-In **Keys and settings**, under Updates, **Check for updates** looks at once and always answers, even for a version you chose Later for. **Check for updates when Brickability opens** turns the check at start off or on; choose Save after changing it. No AI service is used, and no key is needed.
+In **Keys and settings**, under Updates, **Check for updates** looks at once and always answers, even for a version you chose Later for. **Check for updates automatically** (called **Check for updates when Brickability opens** before version 1.5.0) turns these checks off or on; choose Save after changing it. No AI service is used, and no key is needed.
 
 ## Your keys
 
@@ -265,7 +266,7 @@ While a page waits, the status says which page, which AI service it was sent to,
 When it finishes, the text is saved to the file you chose, and updated there each time more pages are converted.
 
 - **On Windows**, the text is also in **Parts list and building instructions as text**. The **Save** button always shows Save As, offering the file you used before; Cancel there saves nothing.
-- **On Android**, **Read instructions** shows the text one paragraph at a time. Bags, steps and parts are headings, so TalkBack's heading navigation jumps between them. **Save** asks for a folder; if the booklet is not converted yet, it asks whether to convert it now. **Share** sends the files to any app you choose, such as email or a braille notetaker app.
+- **On Android**, **Read instructions** shows the text one paragraph at a time. Bags, steps and parts are headings, so TalkBack's heading navigation jumps between them. From version 1.5.0 you can also move through it by voice: see [Voice commands on Android](#voice-commands-on-android). **Save** asks for a folder; if the booklet is not converted yet, it asks whether to convert it now. **Share** sends the files to any app you choose, such as email or a braille notetaker app.
 
 ### Several sets at once
 
@@ -293,6 +294,8 @@ The sorting guide first suggests bead organizers from The Beadery: which size an
 The organizers it plans with are The Beadery's: small is the 12 Compartment Small Bead Keeper Box (model 2173, 7.5 by 5.25 by 1.625 inches), medium the 18 Compartment Organizer Box (model 2182, 10.75 by 6.625 by 1.75 inches) and large the 32 Compartment Large Bead Keeper Box (model 2176, 13.75 by 8.625 by 1.375 inches). The Beadery lists only each box's outside size, so Brickability plans on compartments of roughly 1.5 by 2 inches, which hold a piece up to about 5 by 6 studs (a long thin piece can lie corner to corner). The small organizer's compartments can be taken out: pieces too big for a compartment go in a small organizer with its compartments taken out, which holds pieces up to about 15 by 22 studs, and the guide says which pieces those are. Anything bigger is kept on a tray.
 
 Bag by bag, in bag number order, it lists the pieces by color, then by shape, then by length. It then goes through the bag's steps in order.
+
+On Android, from version 1.5.0, "next sorting step" goes through the guide by voice, a bag's sorting first and then each of its steps: see [Voice commands on Android](#voice-commands-on-android).
 
 ### How to read the text
 
@@ -345,14 +348,30 @@ The scanner speaks through your screen reader. If none is running, it uses the W
 
 From a set, choose **Piece scanner**. Put the sheet of paper on the table, lay one piece in the middle, and hold your camera above it, pointing down, so it sees the whole sheet. The first time, choose **Allow camera** if the phone asks. There is no calibration: the phone finds the Letter sheet in each picture and measures against it.
 
-- **Scan piece**: the phone says the piece's color and size, which step uses it and where it goes. If the picture isn't right, it says what to fix, such as "Move the camera to your left", "Move the camera closer to the sheet", "Lower your camera on the left side" or "Hold still", checks again every second, and scans by itself when the picture is right. From version 1.4.0 it also says when the sheet itself is in place.
-- **Previous step**, **Next step** and **Repeat step** move through the steps.
+- **Scan piece**: the phone says the piece's color and size, which step uses it and where it goes. If the picture isn't right, it says what to fix, such as "Move the camera to your left", "Bring the camera closer to the sheet", "Lower your camera on the left side" or "Hold still", checks again every second, and scans by itself when the picture is right. From version 1.4.0 it also says when the sheet itself is in place.
+- **Previous step**, **Next step** and **Repeat step** move through the steps. From version 1.5.0, with **Voice commands** on, say "next piece step", "previous piece step", "repeat piece step" or "first piece step" instead: see [Voice commands on Android](#voice-commands-on-android).
 
 When the picture is right, every Android scanner tells you three ways: it says so, it vibrates twice, and, from version 1.4.0, it flashes a thick yellow frame around the screen with a large In position sign in black on yellow, for anyone with some sight. The sign flashes 3 times, slower than 3 flashes a second, then stays on for a second. TalkBack skips it, since you already hear the sentence, and it never blocks a button.
 
 From version 1.1.0, if your phone has a light (most do, beside the camera), you don't need a lamp in a dim room. When the room has been dim for a few seconds, the phone turns on its own light, and it stays on until you leave the camera screen. From version 1.4.0 it says "It is dark, so I turned on the light." when it does. A hand passing over the camera doesn't turn it on. On Android 15 and later, the light also brightens for each scan, like a camera's flash, then dims again. The camera focuses on its own, and on the middle of the sheet just before each scan. The light also comes on for the box and points scanners and the assembled figure check, but not when reading the code from a computer screen to move your keys, where it would glare on the screen. The scanners always use the camera on the back of the phone.
 
 In Keys and settings, under Piece scanner, **Keep giving directions for** sets how long the camera screens keep giving directions (45 seconds by default, up to no time limit). If Android's "Time to take action" (Settings, Accessibility, Timing controls) is longer, the longer one is used. **Vibrate when the picture is right** turns the vibration off.
+
+### Voice commands on Android
+
+From version 1.5.0, you can sort and build hands free, with the pieces in your hands. Turn on **Voice commands** in **Read instructions** or in the **Piece scanner**: it is one switch, so turning it on in one place turns it on in both, and it stays as you leave it. The first time, the phone asks to use the microphone. Say each command on its own, with nothing before or after it.
+
+| Where | Say | What it does |
+|---|---|---|
+| Read instructions | "next building step", "previous building step", "repeat building step" or "first building step" | Says a building step, with its parts and what to do, and the bag when the step starts one. The page moves to it. |
+| Read instructions | "next sorting step", "previous sorting step", "repeat sorting step" or "first sorting step" | Goes through the sorting guide: each bag's pieces by color, shape and length, then each of its steps with the pieces it needs. |
+| Piece scanner | "next piece step", "previous piece step", "repeat piece step" or "first piece step" | Does what **Next step**, **Previous step** and **Repeat step** do; "first piece step" goes back to step 1. |
+
+- The first command says the first step. At either end, the phone says it is the first or last step.
+- Sorting and building each keep their own place, so you can check a sorting step and go back to building where you were.
+- Brickability remembers where you were in the instructions: the next time you open them, the page opens at your building step (or your sorting step, if you have only sorted), and the commands go on from there. With Voice commands on, it says to say "repeat building step" to hear where you were.
+- The phone listens only while that screen is open; locking the phone stops it, and it starts again when you come back. The phone reading a step aloud, with TalkBack or its own voice, never counts as a command.
+- Where the phone has its own speech recognition (Android 12 and later, usually), what you say stays on the phone; otherwise the phone's speech service may use the internet. On some phones, a short sound plays each time the phone starts listening again.
 
 ### What it can and cannot tell
 
@@ -403,7 +422,7 @@ If you scanned the sealed box first, the check is told which figure it is, which
 
 ## Insiders points scanner
 
-Some sets have a square code in the paper building booklet that is worth LEGO Insiders points. Choose **Insiders points scanner** (Alt+O on Windows) from the first screen or main window; it is separate from the minifigure scanner and needs no set loaded. Hold the booklet page with the code under the webcam, or hold your camera above it, pointing down. On Android, from version 1.4.0, it tells you how to move the camera until it reads the code, such as "Move the camera closer to the page" or "Lower your camera on the left side", then vibrates and flashes the In position sign. Brickability reads the code on its own and says where its link goes, once while the page stays in view. When it is a LEGO link, choose **Open link** (Alt+L on Windows) to open it in your web browser, sign in to your LEGO account there if you are not already, and claim the points on LEGO's own page. Brickability never asks for your LEGO password and does not sign in for you: LEGO has no way for other programs to add points. A link to any other website is opened only after you say yes. If a code holds no link, Brickability reads out what it says. **Read code** (Alt+R on Windows) reads once more on demand.
+Some sets have a square code in the paper building booklet that is worth LEGO Insiders points. Choose **Insiders points scanner** (Alt+O on Windows) from the first screen or main window; it is separate from the minifigure scanner and needs no set loaded. Hold the booklet page with the code under the webcam, or hold your camera above it, pointing down. On Android, from version 1.4.0, it tells you how to move the camera until it reads the code, such as "Bring the camera closer to the page" or "Lower your camera on the left side", then vibrates and flashes the In position sign. Brickability reads the code on its own and says where its link goes, once while the page stays in view. When it is a LEGO link, choose **Open link** (Alt+L on Windows) to open it in your web browser, sign in to your LEGO account there if you are not already, and claim the points on LEGO's own page. Brickability never asks for your LEGO password and does not sign in for you: LEGO has no way for other programs to add points. A link to any other website is opened only after you say yes. If a code holds no link, Brickability reads out what it says. **Read code** (Alt+R on Windows) reads once more on demand.
 
 ## Costs
 
@@ -490,7 +509,7 @@ To remove Brickability completely, uninstall it (see "Installing"), delete the `
 
 ### Where things are stored on Android
 
-Your files go to the folder you chose when Save asked, one folder per build, named by what each holds. Nothing goes to a shared folder on your behalf. Keys are kept encrypted on the phone and never written to a file. Downloaded booklets, converted pages, descriptions and settings are kept inside the app, so uninstalling Brickability removes them; the files you saved to your own folder stay.
+Your files go to the folder you chose when Save asked, one folder per build, named by what each holds. Nothing goes to a shared folder on your behalf. Keys are kept encrypted on the phone and never written to a file. Downloaded booklets, converted pages, descriptions, settings and your place in the instructions are kept inside the app, so uninstalling Brickability removes them; the files you saved to your own folder stay.
 
 ## Settings, checks and the log
 
@@ -532,7 +551,9 @@ If you installed Brickability for every user of the computer, it is in `C:\Progr
 
 ### If something goes wrong on Android
 
-**The camera screens say they can't see the sheet.** Use a sheet that stands out from the table, in good light, and move the camera further away until the whole sheet is in view.
+**The camera screens say they can't see the sheet.** Use a sheet that stands out from the table, in good light, and bring the camera further away from the sheet until all of it is in view.
+
+**Voice commands turned themselves off.** The phone says why: allow the microphone for Brickability (in the phone's Settings, under Apps), install the Google app if the phone has no speech recognition, or turn Voice commands off and on if recognition kept failing.
 
 **An update does not install.** Android installs an update only over a version signed the same way. If Brickability was installed from a test build, uninstall it, then install the newest release from this page.
 
@@ -556,7 +577,7 @@ The Android scanner is tested on the phone with drawn pictures only. These check
 12. A keys file from Save keys file for my phone, imported on the phone.
 13. A real wrong key typed in each box on the phone (and on Windows): saving should name the service that refused it. With your real keys, every key should work.
 14. A sealed Series 25 box from each factory (Mexico for the Americas, the Czech Republic for Europe), bottom up, with your camera pointing down at it from about a hand's height: the right figure is said, once, until the box is taken away.
-15. A box's bottom with the square code covered, then Read code: it should give its directions for finding a code and never read out the shop barcode's digits. The phone held high above the box, then lowered slowly: it should name the figure once the square code is close enough.
+15. A box's bottom with the square code covered, then Read code: it should give its directions for finding a code and never read out the shop barcode's digits. The camera held far from the box, then brought closer slowly: it should say "Bring the camera closer to the box." and name the figure once the square code is close enough.
 16. A dim room, then Read code: within a few seconds the light should turn on and the phone say "It is dark, so I turned on the light."; on a phone with no light, it should say the picture is too dark.
 17. Teach code after opening a box whose code it did not know, then the same code again: it should name the figure.
 18. Import code list with a fan list, then a box from that list.
@@ -587,5 +608,7 @@ The Android scanner is tested on the phone with drawn pictures only. These check
 38. Each scanner, when the picture comes right (the sheet, a piece, a sticker, an assembled figure, a box code, a points code): the sentence, two vibrations, and, with a sighted helper, the yellow In position sign flashing 3 times, then staying a second.
 39. Updates, from 1.4.0 on, when a newer release is out: the dialog when Brickability opens, with what is new; Later, then opening again (not asked); Check for updates (asked); Update now, Android's install question, and Brickability opening at the new version with your keys kept.
 40. The app's icon: TalkBack should say Brickability on it, on the home screen and in the app list. With a sighted helper: it should show the whole Brickability logo on blue, with nothing cut off, whether the launcher rounds the corners or makes circles.
+41. Voice commands in the Piece scanner, from 1.5.0, with TalkBack on and then off: turn on **Voice commands** and allow the microphone. Saying "next piece step", "previous piece step" and "repeat piece step" should each say the right step, also while the phone is still reading a step. The phone reading a step aloud should never move to another step by itself. Locking the phone should stop the listening; it should start again when you come back.
+42. Voice commands in Read instructions for a converted set: "next building step" should say step 1 with its bag, and the page should move to it; "next sorting step" should say bag 1's pieces by color; "repeat building step" should then say step 1 again. "next piece step" should do nothing there. Go back, then open Read instructions again: the page should open at step 1, and "next building step" should say step 2.
 
 Things that need no LEGO, but do need a phone and a person: choosing a folder when Save asks, and checking that the files appear there with their build names.
