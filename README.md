@@ -17,7 +17,7 @@ Each release is on the [Brickability releases page](https://github.com/trodick/b
 - **Windows**, named such as "Brickability 5.3.0", with tags such as `v5.3.0`. It runs on Windows 10 and Windows 11, with NVDA, JAWS or Narrator.
 - **Android**, named such as "Brickability for Android 1.0.0", with tags such as `android-v1.0.0`. It runs on Android 10 or later, with TalkBack.
 
-The two do the same things, and read the same: a set converted on the phone gives the same file as one converted on Windows. Where they differ, this guide says so, with headings and labels that name Windows or Android. The Android version also gives guided framing: whenever the camera is in use, the phone tells you how to move it until the picture is right. From Android version 1.1.0, in a dim room the phone also turns on its own light, and the camera focuses on its own. From Android version 1.4.0, every scanner guides you, and when the picture is right it says so, vibrates twice and flashes a large yellow In position sign for anyone with some sight; the phone also says when it turns its light on, and Brickability updates itself. The scanners are on Android only: Windows version 6.0.0 removed its webcam scanners. From Windows version 7.0.0, Brickability for Windows updates itself too. From Windows version 7.3.0 and Android version 1.6.0, your keys move between the two by themselves (see "Keys moving by themselves").
+The two do the same things, and read the same: a set converted on the phone gives the same file as one converted on Windows. Where they differ, this guide says so, with headings and labels that name Windows or Android. The Android version also gives guided framing: whenever the camera is in use, the phone tells you how to move it until the picture is right. From Android version 1.1.0, in a dim room the phone also turns on its own light, and the camera focuses on its own. From Android version 1.4.0, every scanner guides you, and when the picture is right it says so, vibrates twice and flashes a large yellow In position sign for anyone with some sight; the phone also says when it turns its light on, and Brickability updates itself. The scanners are on Android only: Windows version 6.0.0 removed its webcam scanners. From Windows version 7.0.0, Brickability for Windows updates itself too. From Windows version 7.4.0 and Android version 1.7.0, a keys file is the only way to move your keys between the two (see "Moving your keys from Windows to your phone"): the QR code and keys moving by themselves on Wi-Fi were removed, because they did not work reliably.
 
 ## What it does
 
@@ -129,21 +129,9 @@ When you save your keys (**OK** on Windows, **Save** on Android), each key you c
 
 ### Moving your keys from Windows to your phone
 
-If you use Brickability on Windows, you don't need to type your keys again on the phone. Once a key is saved on Windows, two more buttons appear in **Keys and settings** there. Both use only your saved keys: if a box has a change you have not saved, they say so first. Both check your saved keys again, and never send a key its service refuses.
+If you use Brickability on Windows, you don't need to type your keys again on the phone. Once a key is saved on Windows, one more button appears in **Keys and settings** there. It uses only your saved keys: if a box has a change you have not saved, it says so first. It checks your saved keys again, and never saves a key its service refuses.
 
-- **Show settings for my phone** (Alt+S) shows a large QR code. On the phone, open Keys and settings and choose **Scan a code from the Windows app**, then hold the phone up to the computer screen, about an arm's length away. The phone says which way to move, vibrates when it has read the code, and asks whether to save what it found. Anyone who can see the code can read your keys, so close the window when you are done. A new code is made every 3 minutes, and the phone refuses a code more than 6 minutes old, so an old photo of it can't be used later. When the phone and the computer are on the same Wi-Fi, the window on the computer closes on its own once the phone has saved the settings.
-- **Save keys file for my phone** (Alt+F) saves a text file with one key per line (one `service: key` per line, such as `brickset: ...`). Send it to the phone (by email or a cable), import it there with **Import keys from a file**, then delete it: it holds your keys as plain text.
-
-On Android 17 and later, after you save a scanned code, the phone asks to reach devices on your local network (Android's Nearby devices permission). Allow it: without it, the window on the computer can't close by itself, and your keys can't move by themselves. To allow it later, open the phone's Settings, then Apps, Brickability, Permissions, Nearby devices.
-
-### Keys moving by themselves
-
-From Windows version 7.3.0 and Android version 1.6.0, once you have scanned the code from **Show settings for my phone**, the computer and the phone are paired, and you don't need to move keys by hand again. When Brickability for Windows starts, and every minute while it is open, it looks for the phone on the same Wi-Fi. If Brickability is open on the phone, each fills in the keys it has none of from the other, and says which it copied, such as "Copied your Gemini key from your phone." on Windows or "Copied your Brickset and Gemini keys from your Windows computer." on the phone. So opening Brickability on both is enough; the phone may wait up to a minute.
-
-- A key you typed is never replaced: only a missing key is copied.
-- Nothing goes over the internet. What the two send each other is sealed with a secret that only they share, from the code you scanned, so another device on the Wi-Fi can't read it.
-- Nothing is said when no key was missing.
-- To pair again, or with another computer, scan a new code. Each keeps up to 5 pairings.
+**Save keys file for my phone** (Alt+F) saves a text file with one key per line (one `service: key` per line, such as `brickset: ...`). Send it to the phone (by email or a cable), import it there with **Import keys from a file**, then delete it: it holds your keys as plain text. This file is the only way to move keys between your computer and your phone. You can also write the file yourself, in the same form.
 
 ## Finding a set
 
@@ -450,7 +438,7 @@ Each control has a shortcut letter: press Alt with the letter.
 | Keys and settings | Alt+K |
 | Exit | Alt+X |
 
-In Keys and settings: Show settings for my phone Alt+S, Save keys file for my phone Alt+F (both shown once a key is saved), Log detail Alt+D, Check for updates automatically Alt+U.
+In Keys and settings: Save keys file for my phone Alt+F (shown once a key is saved), Log detail Alt+D, Check for updates automatically Alt+U.
 
 ### TalkBack on Android
 
@@ -471,7 +459,7 @@ Brickability keeps its own files in `%LOCALAPPDATA%\Brickability` (AppData, Loca
 
 | What | Where |
 |---|---|
-| API keys | **Windows Credential Manager**, one entry for each key, named for example `Brickability/ollama_key`, and `Brickability/phone_pairs` for the phones that keys move to by themselves. Only your Windows account can read them. To see or remove them, open Control Panel, then Credential Manager, then Windows Credentials. |
+| API keys | **Windows Credential Manager**, one entry for each key, named for example `Brickability/ollama_key`. Only your Windows account can read them. To see or remove them, open Control Panel, then Credential Manager, then Windows Credentials. |
 | Other settings: converter and model names | `%LOCALAPPDATA%\Brickability\settings.json`. This file never holds keys. |
 | Saved text, parts list and steps | Wherever you choose in the Save As dialog (shown the first time you convert a booklet, and each time you choose Save). Nothing is saved if you choose Cancel. The suggested names say what a file holds: `<set name> main build.html`, such as `Orange Cat main build.html`. For a set with several booklets, one file for each: `<set name> main build booklet <N>.html`, or, if you chose all booklets in one file, `<set name> main build all booklets.html`. For a Creator 3 in 1 set, one file for each model: `<set name> main build.html` for model 1 and `<set name> alternate model <N>, <model name>.html` for the others. For an alternate build: `<name> alternate build of <set name>.html`. Files saved by earlier versions keep their old names and stay in `Documents\Brickability`, such as `11511-1_details.txt` |
 | The file chosen in Save As for each set's text | `%LOCALAPPDATA%\Brickability\saved_files.json` |
@@ -499,7 +487,7 @@ Your files go to the folder you chose when Save asked, one folder per build, nam
 
 **Log detail** in **Keys and settings** (Alt+D there on Windows) sets how much Brickability's log writes, for tracing slow or stuck work: **Problems only** (errors, and slow or stuck work), **Normal** (also how long each page, request and download took; the default), or **Detailed** (every step, for tracing a problem). A change takes effect as soon as you save. The log records how long each page, each request to the AI service, each download and each task took, every retry and why, and the token counts the service reports. It never holds your API keys or the text of the pages. Send the log when you report a problem.
 
-**On Windows**, the log is `%LOCALAPPDATA%\Brickability\logs\brickability.log`. When a page or download takes longer than 90 seconds, or the window stops answering for 15 seconds, the log shows exactly where Brickability is waiting. To check every part of Brickability, run the self-test: press Windows key and R, type the line below, and press Enter. It checks the window library, the PDF reader, screen reader speech, key storage, web access, the picture tools and the phone QR code, and that every installed file matches `manifest.json`, then writes a report to `%LOCALAPPDATA%\Brickability\self-test.txt`. Each line starts with OK or FAIL.
+**On Windows**, the log is `%LOCALAPPDATA%\Brickability\logs\brickability.log`. When a page or download takes longer than 90 seconds, or the window stops answering for 15 seconds, the log shows exactly where Brickability is waiting. To check every part of Brickability, run the self-test: press Windows key and R, type the line below, and press Enter. It checks the window library, the PDF reader, screen reader speech, key storage, web access and the picture tools, and that every installed file matches `manifest.json`, then writes a report to `%LOCALAPPDATA%\Brickability\self-test.txt`. Each line starts with OK or FAIL.
 
 ```text
 "%LOCALAPPDATA%\Programs\Brickability\Brickability.exe" --self-test
@@ -555,42 +543,41 @@ The Android scanner is tested on the phone with drawn pictures only. These check
 8. Guided framing, Scan piece with the sheet cut off at each side of the picture in turn: it should say to move the camera toward that side (to your left, to your right, away from you, toward you).
 9. Guided framing, tilting the phone each way: "Lower your camera at the far end" when the top is raised, and "on the left side", "on the right side" or "at the near end" for the others.
 10. Guided framing with a shaking or slow hand: "Hold still" should still end in a scan, and with the default 45 seconds a careful, slow mover should finish. If not, try a longer "Keep giving directions for".
-11. A real code from Brickability on Windows: hold the phone at arm's length and follow the directions until it reads the code, including while the window's code changes (every 3 minutes). Then, with both on the same Wi-Fi, say Yes on the phone: the Windows window should say your phone has the settings and close.
-12. A keys file from Save keys file for my phone, imported on the phone.
-13. A real wrong key typed in each box on the phone (and on Windows): saving should name the service that refused it. With your real keys, every key should work.
-14. A sealed Series 25 box from each factory (Mexico for the Americas, the Czech Republic for Europe), bottom up, with your camera pointing down at it from about a hand's height: the right figure is said, once, until the box is taken away.
-15. A box's bottom with the square code covered, then Read code: it should give its directions for finding a code and never read out the shop barcode's digits. The camera held far from the box, then brought closer slowly: it should say "Bring the camera closer to the box." and name the figure once the square code is close enough.
-16. A dim room, then Read code: within a few seconds the light should turn on and the phone say "It is dark, so I turned on the light."; on a phone with no light, it should say the picture is too dark.
-17. Teach code after opening a box whose code it did not know, then the same code again: it should name the figure.
-18. Import code list with a fan list, then a box from that list.
-19. A real sticker put on centered, then a little off to one side, then crooked: Check sticker should say it is right, then which way to move it and about how far, then which way to turn it.
-20. A sticker put on the wrong way up, with an AI key set: Check sticker should say to turn it.
-21. The same checks with no AI key: the place and the straightness should still be said, with the sentence that the way up cannot be checked.
-22. A light sticker on a light piece, such as a white sticker on a light gray tile: it should still be found, or say it cannot see a sticker.
-23. An assembled minifigure with its head turned around, then one with a second face printed on the back of its head: the check should say to turn the head 180 degrees, then name both faces without calling the second one wrong.
-24. Two sets converting at once: both notifications, each named by its set, and both sets' pages kept.
-25. A saved web page opened in the phone's browser, with each Display setting and with TalkBack: the four headings, the heading for each step, and the settings remembered.
-26. A slow conversion: the waiting status, and "Still converting" said each minute; then Share the log from Check setup.
-27. With TalkBack on, scan the same piece twice: the second result should be said again. With a braille display, the result should show no stray cell at its end.
-28. With TalkBack on, open Brickability: it should say "Brickability" once, then "Find a set".
-29. With TalkBack on, refuse the camera for good, then open the Piece scanner: the intro and why the camera is needed are said once, and focus is on Allow camera.
-30. With TalkBack on, each group of choices in Keys and settings, and a question with a list of choices: the group's name should be said once, as you move into its choices.
-31. A slow sticker check: the screen shows how long it has waited, without saying it.
-32. A saved web page in the phone's browser with TalkBack: the headings list should read in order with no level skipped, each bag's heading saying which part it is in; following a link in "Parts of this page" should move to that part; choosing Yellow text on the light page should say it is hard to read there and keep the usual color.
-33. A real paper building booklet with an Insiders points code: the phone should say it is a LEGO link and name the site; Open link should open LEGO's page in the browser, where you sign in and claim the points.
-34. Each brand's set opened from its list, with real web access, should download and convert:
+11. A keys file from Save keys file for my phone, imported on the phone.
+12. A real wrong key typed in each box on the phone (and on Windows): saving should name the service that refused it. With your real keys, every key should work.
+13. A sealed Series 25 box from each factory (Mexico for the Americas, the Czech Republic for Europe), bottom up, with your camera pointing down at it from about a hand's height: the right figure is said, once, until the box is taken away.
+14. A box's bottom with the square code covered, then Read code: it should give its directions for finding a code and never read out the shop barcode's digits. The camera held far from the box, then brought closer slowly: it should say "Bring the camera closer to the box." and name the figure once the square code is close enough.
+15. A dim room, then Read code: within a few seconds the light should turn on and the phone say "It is dark, so I turned on the light."; on a phone with no light, it should say the picture is too dark.
+16. Teach code after opening a box whose code it did not know, then the same code again: it should name the figure.
+17. Import code list with a fan list, then a box from that list.
+18. A real sticker put on centered, then a little off to one side, then crooked: Check sticker should say it is right, then which way to move it and about how far, then which way to turn it.
+19. A sticker put on the wrong way up, with an AI key set: Check sticker should say to turn it.
+20. The same checks with no AI key: the place and the straightness should still be said, with the sentence that the way up cannot be checked.
+21. A light sticker on a light piece, such as a white sticker on a light gray tile: it should still be found, or say it cannot see a sticker.
+22. An assembled minifigure with its head turned around, then one with a second face printed on the back of its head: the check should say to turn the head 180 degrees, then name both faces without calling the second one wrong.
+23. Two sets converting at once: both notifications, each named by its set, and both sets' pages kept.
+24. A saved web page opened in the phone's browser, with each Display setting and with TalkBack: the four headings, the heading for each step, and the settings remembered.
+25. A slow conversion: the waiting status, and "Still converting" said each minute; then Share the log from Check setup.
+26. With TalkBack on, scan the same piece twice: the second result should be said again. With a braille display, the result should show no stray cell at its end.
+27. With TalkBack on, open Brickability: it should say "Brickability" once, then "Find a set".
+28. With TalkBack on, refuse the camera for good, then open the Piece scanner: the intro and why the camera is needed are said once, and focus is on Allow camera.
+29. With TalkBack on, each group of choices in Keys and settings, and a question with a list of choices: the group's name should be said once, as you move into its choices.
+30. A slow sticker check: the screen shows how long it has waited, without saying it.
+31. A saved web page in the phone's browser with TalkBack: the headings list should read in order with no level skipped, each bag's heading saying which part it is in; following a link in "Parts of this page" should move to that part; choosing Yellow text on the light page should say it is hard to read there and keep the usual color.
+32. A real paper building booklet with an Insiders points code: the phone should say it is a LEGO link and name the site; Open link should open LEGO's page in the browser, where you sign in and claim the points.
+33. Each brand's set opened from its list, with real web access, should download and convert:
     - a Brickcraft set;
     - a COBI set, whose page pictures should become one PDF;
     - a KRE-O set;
     - a Lumibricks set with two booklets, asking which booklet;
     - a MEGA set by its product code. A wrong MEGA code should say there are no instructions at that address.
-35. A set that is not listed: download its PDF from the brand's page in the browser and choose it as a file. Then another set, typing its PDF's link. Both should convert.
-36. All brands with a set name you don't know the brand of: the findings should read well with TalkBack, and the sets found should open.
-37. Printable text, sent to a braille embosser or printed: the headings on their own lines, the paragraphs wrapped by the printer.
-38. Each scanner, when the picture comes right (the sheet, a piece, a sticker, an assembled figure, a box code, a points code): the sentence, two vibrations, and, with a sighted helper, the yellow In position sign flashing 3 times, then staying a second.
-39. Updates, from 1.4.0 on, when a newer release is out: the dialog when Brickability opens, with what is new; Later, then opening again (not asked); Check for updates (asked); Update now, Android's install question, and Brickability opening at the new version with your keys kept.
-40. The app's icon: TalkBack should say Brickability on it, on the home screen and in the app list. With a sighted helper: it should show the whole Brickability logo on blue, with nothing cut off, whether the launcher rounds the corners or makes circles.
-41. Voice commands in the Piece scanner, from 1.5.0, with TalkBack on and then off: turn on **Voice commands** and allow the microphone. Saying "next piece step", "previous piece step" and "repeat piece step" should each say the right step, also while the phone is still reading a step. The phone reading a step aloud should never move to another step by itself. Locking the phone should stop the listening; it should start again when you come back.
-42. Voice commands in Read instructions for a converted set: "next building step" should say step 1 with its bag, and the page should move to it; "next sorting step" should say bag 1's pieces by color; "repeat building step" should then say step 1 again. "next piece step" should do nothing there. Go back, then open Read instructions again: the page should open at step 1, and "next building step" should say step 2.
+34. A set that is not listed: download its PDF from the brand's page in the browser and choose it as a file. Then another set, typing its PDF's link. Both should convert.
+35. All brands with a set name you don't know the brand of: the findings should read well with TalkBack, and the sets found should open.
+36. Printable text, sent to a braille embosser or printed: the headings on their own lines, the paragraphs wrapped by the printer.
+37. Each scanner, when the picture comes right (the sheet, a piece, a sticker, an assembled figure, a box code, a points code): the sentence, two vibrations, and, with a sighted helper, the yellow In position sign flashing 3 times, then staying a second.
+38. Updates, from 1.4.0 on, when a newer release is out: the dialog when Brickability opens, with what is new; Later, then opening again (not asked); Check for updates (asked); Update now, Android's install question, and Brickability opening at the new version with your keys kept.
+39. The app's icon: TalkBack should say Brickability on it, on the home screen and in the app list. With a sighted helper: it should show the whole Brickability logo on blue, with nothing cut off, whether the launcher rounds the corners or makes circles.
+40. Voice commands in the Piece scanner, from 1.5.0, with TalkBack on and then off: turn on **Voice commands** and allow the microphone. Saying "next piece step", "previous piece step" and "repeat piece step" should each say the right step, also while the phone is still reading a step. The phone reading a step aloud should never move to another step by itself. Locking the phone should stop the listening; it should start again when you come back.
+41. Voice commands in Read instructions for a converted set: "next building step" should say step 1 with its bag, and the page should move to it; "next sorting step" should say bag 1's pieces by color; "repeat building step" should then say step 1 again. "next piece step" should do nothing there. Go back, then open Read instructions again: the page should open at step 1, and "next building step" should say step 2.
 
 Things that need no LEGO, but do need a phone and a person: choosing a folder when Save asks, and checking that the files appear there with their build names.
