@@ -6,7 +6,7 @@ Brickability lets a blind builder build a LEGO set on their own. It turns a set'
 
 Besides LEGO, it opens sets from **Brickcraft**, **COBI**, **KRE-O**, **Lumibricks** and **MEGA**, whose bricks fit LEGO's and whose instructions are online. When you don't know who makes a set, your AI service can search the web for it.
 
-To provide feedback, email [brickability@gmail.com](mailto:brickability@gmail.com)
+To provide feedback, email [feedback@brickability.app](mailto:feedback@brickability.app)
 
 ## About this repository
 
