@@ -4,7 +4,7 @@
 
 Brickability lets a blind builder build a LEGO set on their own. It turns a set's picture booklet into text that a screen reader reads aloud: a web page, or printable text for a printer or a braille embosser. It gets the parts list with colors, sorts the pieces into bags and steps, and, on Android, uses the phone's camera to name a piece and say where it goes, check a sticker, and name the figure in a sealed minifigure box.
 
-Besides LEGO, it opens sets from **Brickcraft**, **COBI**, **KRE-O**, **Lumibricks** and **MEGA**, whose bricks fit LEGO's and whose instructions are online. When you don't know who makes a set, your AI service can search the web for it.
+Besides LEGO, it opens sets from **Brickcraft**, **COBI**, **KRE-O**, **Lumibricks**, **MEGA** and **ArtorBricks**, whose bricks fit LEGO's and whose instructions are online. When you don't know who makes a set, your AI service can search the web for it.
 
 To provide feedback, email [feedback@brickability.app](mailto:feedback@brickability.app)
 
@@ -17,7 +17,7 @@ Each release is on the [Brickability releases page](https://github.com/trodick/b
 - **Windows**, named such as "Brickability 5.3.0", with tags such as `v5.3.0`. It runs on Windows 10 and Windows 11, with NVDA, JAWS or Narrator.
 - **Android**, named such as "Brickability for Android 1.0.0", with tags such as `android-v1.0.0`. It runs on Android 10 or later, with TalkBack.
 
-The two do the same things, and read the same: a set converted on the phone gives the same file as one converted on Windows. Where they differ, this guide says so, with headings and labels that name Windows or Android. The Android version also gives guided framing: whenever the camera is in use, the phone tells you how to move it until the picture is right. From Android version 1.1.0, in a dim room the phone also turns on its own light, and the camera focuses on its own. From Android version 1.4.0, every scanner guides you, and when the picture is right it says so, vibrates twice and flashes a large yellow In position sign for anyone with some sight; the phone also says when it turns its light on, and Brickability updates itself. The scanners are on Android only: Windows version 6.0.0 removed its webcam scanners. From Windows version 7.0.0, Brickability for Windows updates itself too. From Windows version 7.4.0 and Android version 1.7.0, a keys file is the only way to move your keys between the two (see "Moving your keys from Windows to your phone"): the QR code and keys moving by themselves on Wi-Fi were removed, because they did not work reliably.
+The two do the same things, and read the same: a set converted on the phone gives the same file as one converted on Windows. Where they differ, this guide says so, with headings and labels that name Windows or Android. The Android version also gives guided framing: whenever the camera is in use, the phone tells you how to move it until the picture is right. From Android version 1.1.0, in a dim room the phone also turns on its own light, and the camera focuses on its own. From Android version 1.4.0, every scanner guides you, and when the picture is right it says so, vibrates twice and flashes a large yellow In position sign for anyone with some sight; the phone also says when it turns its light on, and Brickability updates itself. The scanners are on Android only: Windows version 6.0.0 removed its webcam scanners. From Windows version 7.0.0, Brickability for Windows updates itself too. From Windows version 7.4.0 and Android version 1.7.0, a keys file is the only way to move your keys between the two (see "Moving your keys from Windows to your phone"): the QR code and keys moving by themselves on Wi-Fi were removed, because they did not work reliably. From Windows version 7.5.0 and Android version 1.8.0, Brickability also opens ArtorBricks sets.
 
 ## What it does
 
@@ -109,6 +109,7 @@ This table lists each source Brickability uses, what it gives, and which key it 
 | Brickcraft sets and instruction booklets | A list built into Brickability, copied from [Brickcraft's instructions page](https://shopbrickcraft.com/pages/building-instructions) | None |
 | COBI, KRE-O and Lumibricks sets | Lists built into Brickability, copied from [COBI's manuals catalog](https://cobi.pl/katalog-instrukcji), [Hasbro's instructions site](https://instructions.hasbro.com) and [Lumibricks' manuals library](https://manuals.lumibricks.com/) | None |
 | MEGA sets | [Mattel's instruction sheets](https://service.mattel.com), by the product code on the box | None |
+| ArtorBricks sets | A list built into Brickability, copied from the instruction posts on [ArtorBricks' blog](https://www.artorbricks.com) | None |
 
 ### Getting your keys
 
@@ -137,9 +138,9 @@ If you use Brickability on Windows, you don't need to type your keys again on th
 
 ### Choosing the brand
 
-The choices are **LEGO**, **Brickcraft**, **COBI**, **KRE-O**, **Lumibricks**, **MEGA**, and **All brands: not sure, also search the web**. Brickability remembers your choice.
+The choices are **LEGO**, **Brickcraft**, **COBI**, **KRE-O**, **Lumibricks**, **MEGA**, **ArtorBricks**, and **All brands: not sure, also search the web**. Brickability remembers your choice.
 
-**On Windows**, when Brickability opens, it asks **"Which brand of set are you looking for?"** with a button for each brand: **LEGO** (Alt+L), **Brickcraft** (Alt+B), **COBI** (Alt+C), **KRE-O** (Alt+K), **Lumibricks** (Alt+M), **MEGA** (Alt+E), and **All brands: not sure, also search the web** (Alt+A). The brand you chose last time has the focus, so pressing Enter keeps it; Escape keeps it too. You can change the brand at any time with the **Brand** dropdown (Alt+R), which has the same choices.
+**On Windows**, when Brickability opens, it asks **"Which brand of set are you looking for?"** with a button for each brand: **LEGO** (Alt+L), **Brickcraft** (Alt+B), **COBI** (Alt+C), **KRE-O** (Alt+K), **Lumibricks** (Alt+M), **MEGA** (Alt+E), **ArtorBricks** (Alt+T), and **All brands: not sure, also search the web** (Alt+A). The brand you chose last time has the focus, so pressing Enter keeps it; Escape keeps it too. You can change the brand at any time with the **Brand** dropdown (Alt+R), which has the same choices.
 
 **On Android**, the question is not asked when Brickability opens, since a phone is opened far more often. Instead, the Brand button at the top of the first screen says which brand you are looking for, such as "Brand: LEGO". It starts as LEGO. To change it, choose the Brand button, then a brand. The brand in use is selected, and Cancel keeps it.
 
@@ -157,7 +158,7 @@ The choices are **LEGO**, **Brickcraft**, **COBI**, **KRE-O**, **Lumibricks**, *
 
 **All brands** is for a set when you don't know who made it. Type its name or number and search. Brickability then:
 
-- looks for it in LEGO's sets (with your Brickset key) and in its lists of Brickcraft, COBI, KRE-O and Lumibricks sets (and MEGA's, when you type a MEGA product code), and
+- looks for it in LEGO's sets (with your Brickset key) and in its lists of Brickcraft, COBI, KRE-O, Lumibricks and ArtorBricks sets (and MEGA's, when you type a MEGA product code), and
 - asks the AI service chosen in Keys and settings to search the web for which brands make that set, or similar sets: the brand, the set's name and number, its pieces, and whether that brand puts its instructions online.
 
 When the search is done, what was found opens: how many sets matched in each brand, then what the web search found, in plain sentences. On Windows it opens in a window: read it with the arrow keys, then press Escape or Close. On Android it opens in the reader. The sets found are then in the list of matching sets, each marked with its brand, ready to open. A set from a brand Brickability doesn't know can't be opened yet, but the findings say where its instructions are.
@@ -179,7 +180,7 @@ What is different for a Brickcraft set:
 
 **A set that is not listed.** The last item in the list of matching sets is always for a set that is not listed, such as "My Brickcraft set is not listed: use its instructions PDF file or web link". Choose it for a new set Brickability does not know yet. Type the set's name as printed on the box, then Brickability offers to open Brickcraft's Building Instructions page in your web browser, where you open the set and use **Download PDF Instructions**. Then choose the downloaded file, or paste the link of Download PDF Instructions. Five bundles, such as the Peeps Easter Basket Bundle, have no instructions link, because their Brickcraft pages have none: build each set in the bundle on its own, or Brickability asks for a PDF the same way. A 3 in 1 set with a booklet for each model, such as the 3 in 1 Gingerbread House, asks which booklet to convert, or all of them, as a LEGO set with several booklets does.
 
-### Other brands: COBI, KRE-O, Lumibricks and MEGA
+### Other brands: COBI, KRE-O, Lumibricks, MEGA and ArtorBricks
 
 These brands put their instructions online, so Brickability can open their sets the same way as Brickcraft's. Choose the brand, type a set name or number, and search. No Brickset key is needed. What is different from a LEGO set is the same as for Brickcraft (above): no parts list for the whole set, no light kit question, and **Missing pieces** says how to ask that brand for a piece, listing each piece by color, shape and size. The last item in the list of matching sets is always "My ... set is not listed", for a set Brickability doesn't know: you give its PDF file or link, as for Brickcraft.
 
@@ -187,6 +188,7 @@ These brands put their instructions online, so Brickability can open their sets 
 - **KRE-O** (Hasbro, no longer made): the 25 sets whose instructions Hasbro still keeps online, mostly Transformers, CityVille and Trolls. Type a name or number, such as `Bumblebee` or `36421`. Hasbro may have no spare pieces left; Missing pieces says how to ask Hasbro Consumer Care.
 - **Lumibricks** (lit building sets, shipped from the US): 166 sets from Lumibricks' manuals library, many with 2 or 3 books. Type a name, number or theme, such as `Edinburgh` or `Cyberpunk`. Missing pieces gives Lumibricks' support email and what to send.
 - **MEGA** (Mattel): MEGA has no list to search, so type the **product code** printed on the box, such as `GFF24` (letters and numbers). Brickability gets Mattel's instruction sheet for that code. If there is none, it says so. Some MEGA sheets cover only the main model; other builds are in Mattel's MEGA app.
+- **ArtorBricks** (large landmark sets, sold on Amazon; from Windows version 7.5.0 and Android version 1.8.0): the 6 sets whose instructions ArtorBricks puts on its blog: Big Ben of London, Christ the Redeemer, Eiffel Tower of Paris, Marina Bay Sands of Singapore, Petronas Towers of Kuala Lumpur and Taipei 101 of Taiwan. Type a name, city or number, such as `Eiffel`, `London` or `5216`; the number is the one on the booklet's cover. The blog shows each page as a picture, not a PDF, so Brickability downloads the pictures in the booklet's order and joins them into one PDF. Christ the Redeemer's blog post starts at the booklet's page 15, with the parts lists, but has every step. ArtorBricks' other sets, such as the Statue of Liberty, Taj Mahal and Colosseum, have no instructions online: choose "My ArtorBricks set is not listed" and give a PDF of the booklet, which you can ask ArtorBricks or the seller for. ArtorBricks has no parts form or support email, so Missing pieces says to ask the seller through your Amazon order.
 
 ## Opening a LEGO set
 
@@ -420,7 +422,7 @@ Each control has a shortcut letter: press Alt with the letter.
 
 | Control | Keys |
 |---|---|
-| Brand (LEGO, Brickcraft, COBI, KRE-O, Lumibricks, MEGA or All brands) | Alt+R |
+| Brand (LEGO, Brickcraft, COBI, KRE-O, Lumibricks, MEGA, ArtorBricks or All brands) | Alt+R |
 | Set name or number | Alt+N |
 | Search | Alt+S |
 | Matching sets list | Alt+M |
@@ -571,6 +573,7 @@ The Android scanner is tested on the phone with drawn pictures only. These check
     - a KRE-O set;
     - a Lumibricks set with two booklets, asking which booklet;
     - a MEGA set by its product code. A wrong MEGA code should say there are no instructions at that address.
+    - an ArtorBricks set, such as Big Ben of London, whose blog pictures should become one PDF with the booklet's pages in order.
 34. A set that is not listed: download its PDF from the brand's page in the browser and choose it as a file. Then another set, typing its PDF's link. Both should convert.
 35. All brands with a set name you don't know the brand of: the findings should read well with TalkBack, and the sets found should open.
 36. Printable text, sent to a braille embosser or printed: the headings on their own lines, the paragraphs wrapped by the printer.
